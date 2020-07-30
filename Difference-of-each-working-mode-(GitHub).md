@@ -22,9 +22,9 @@ On the other hand:
 
 This mode will always be granted someone's FULL permissions.
 
-### Mode 3: Dedicated GitHub user
+### Mode 2.1: Dedicated GitHub user account
 
-This mode will require creating a new GitHub user which will be used to access a GitHub repository for storing staticman data. The site owner needs to invite this user as a repository collaborator. In this mode:
+This mode will require creating a new GitHub user account which will be used to access a GitHub repository for storing staticman data. The site owner needs to invite this user as a repository collaborator. In this mode:
 
 * Comments will be committed by the dedicated user.
 * Only the repository for storing staticman data will be accessible to the dedicated GitHub user.
@@ -39,7 +39,7 @@ Some of the concerns are:
 * You need to provide this account's Personal Access Token, which gives full control of this account.
 * This user won't have access unless you call the staticman connect API
 
-### With existing GitHub user, i.e. yourself.
+### Mode 2.2: With your own user account
 
 This mode is much liking to the Dedicated User mode, except:
 
