@@ -13,10 +13,7 @@ This mode will run as a GitHub App. The site owners can add instances from Marke
 * You can install for organization members.
 * App doesn't need reacting to the adding-collaborator-event and won't be listed as a collaborator.
 
-On the other hand:
-
-* You need to create a new GitHub App from Developer settings.
-* The webhook URL should be static. (Unless you don't need the post-merge-process)
+You need to create a new GitHub App from Developer settings, and provide AppID and private key to make this App working..
 
 ## Mode 2: Personal Access Token
 
@@ -43,16 +40,10 @@ Some of the concerns are:
 
 This mode is much liking to the Dedicated User mode, except:
 
-* Comments will be committed by you.
+* Comments will be committed **by you**. You can't distinguish yourself easily.
 * **ALL** repositories you own/have access to will *ALSO* be accessible.
 * FULL user permissions granted.
 * You can't revoke authorization without losing access to those repos.
 * You will be notified when someone adds you as a collaborator.
 
-And this mode requires:
-
-* Only your Personal Access Token is required.
-
-## Granted by OAuth
-
-TBD...
+Your Personal Access Token is required, which gives full control of YOUR account.
