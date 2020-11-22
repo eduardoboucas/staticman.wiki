@@ -1,6 +1,6 @@
 Below are the key weaknesses in the current Staticman project:
 
-* Missing API documentation. Something like [Swagger](https://www.npmjs.com/package/swagger-ui-express) would be great
+* The Staticman API documentation (Swagger) linked from the README is missing a lot of example requests and responses.
 
 * Outdated documentation on [staticman.net](https://staticman.net/) needs updated to reflect the process of self-hosting on Heroku
 
